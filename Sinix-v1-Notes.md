@@ -1,4 +1,4 @@
-#### Planned Functionality
+#### Planned Features
 
 - [ ] Joystick control android application
 - [ ] JavaScript library to create games with sinix support.
