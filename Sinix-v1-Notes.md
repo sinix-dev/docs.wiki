@@ -1,9 +1,9 @@
 #### Planned Features
 
-- [ ] Joystick control android application.
-- [ ] JavaScript library to create games with sinix support.
-- [ ] Rust crate with joystick event handlers.
-- [ ] Sinix Store to Browse and Distribute Games.
+- [x] Joystick control android application.
+- [x] JavaScript library to create games with sinix support.
+- [x] Rust crate with joystick event handlers.
+- [x] Sinix Store to Browse and Distribute Games.
 
 ![image](https://user-images.githubusercontent.com/26973649/91634412-cfccc780-ea0d-11ea-8450-6eb513bfa113.jpg)
 
